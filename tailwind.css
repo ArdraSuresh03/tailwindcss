@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Vegetable Store</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-green-50">
+
+  <!-- ========== Carousel ========== -->
+  <div class="w-full overflow-hidden relative">
+      <div class="flex animate-[slide_12s_linear_infinite]">
+          <img src="https://images.unsplash.com/photo-1582515073490-dc74e4813a1d" class="w-full h-72 object-cover" />
+          <img src="https://images.unsplash.com/photo-1506809185775-b5d0cc17a26f" class="w-full h-72 object-cover" />
+          <img src="https://images.unsplash.com/photo-1567306226416-28f0efdc88ce" class="w-full h-72 object-cover" />
+      </div>
+  </div>
+
+  <style>
+    @keyframes slide {
+      0% { transform: translateX(0); }
+      33% { transform: translateX(-100%); }
+      66% { transform: translateX(-200%); }
+      100% { transform: translateX(0); }
+    }
+  </style>
+
+  <!-- ========== Heading + Paragraph ========== -->
+  <div class="text-center mt-10 px-4">
+    <h1 class="text-4xl font-bold text-green-700">Fresh Organic Vegetables</h1>
+    <p class="mt-3 text-gray-600 text-lg max-w-2xl mx-auto">
+      Get farm-fresh, chemical-free vegetables delivered straight to your home.
+      We ensure best quality, best price, and best service for every customer.
+    </p>
+  </div>
+
+  <!-- ========== Best Selling Vegetables (Cards) ========== -->
+  <h2 class="text-3xl font-semibold text-green-700 text-center mt-10">Best Selling Vegetables</h2>
+
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-6 p-6">
+
+    <div class="bg-white p-4 shadow rounded-xl text-center">
+      <img src="https://images.unsplash.com/photo-1567306226416-28f0efdc88ce" 
+           class="h-40 w-full object-cover rounded" />
+      <h3 class="mt-3 font-bold text-xl">Tomato</h3>
+      <p class="text-gray-600 text-sm mt-1">Fresh & juicy tomatoes.</p>
+    </div>
+
+    <div class="bg-white p-4 shadow rounded-xl text-center">
+      <img src="https://images.unsplash.com/photo-1582515073490-dc74e4813a1d" 
+           class="h-40 w-full object-cover rounded" />
+      <h3 class="mt-3 font-bold text-xl">Carrot</h3>
+      <p class="text-gray-600 text-sm mt-1">Healthy, crunchy carrots.</p>
+    </div>
+
+    <div class="bg-white p-4 shadow rounded-xl text-center">
+      <img src="https://images.unsplash.com/photo-1506809185775-b5d0cc17a26f" 
+           class="h-40 w-full object-cover rounded" />
+      <h3 class="mt-3 font-bold text-xl">Capsicum</h3>
+      <p class="text-gray-600 text-sm mt-1">Organic mixed capsicums.</p>
+    </div>
+
+  </div>
+
+  <!-- ========== Price Table ========== -->
+  <h2 class="text-3xl font-semibold text-green-700 text-center mt-10">Price List</h2>
+
+  <div class="p-6">
+    <table class="w-full bg-white shadow rounded-xl overflow-hidden">
+      <thead class="bg-green-600 text-white">
+        <tr>
+          <th class="py-3 px-4">Vegetable</th>
+          <th class="py-3 px-4">Price (per kg)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="border-b">
+          <td class="py-3 px-4">Tomato</td>
+          <td class="py-3 px-4">₹40</td>
+        </tr>
+        <tr class="border-b">
+          <td class="py-3 px-4">Carrot</td>
+          <td class="py-3 px-4">₹50</td>
+        </tr>
+        <tr>
+          <td class="py-3 px-4">Capsicum</td>
+          <td class="py-3 px-4">₹70</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- ========== Booking Form ========== -->
+  <h2 class="text-3xl font-semibold text-green-700 text-center mt-10">Book Your Vegetables</h2>
+
+  <div class="max-w-2xl mx-auto bg-white p-6 shadow rounded-xl mt-6">
+
+    <form>
+
+      <!-- Email -->
+      <label class="block mb-2 font-semibold">Email</label>
+      <input type="email" class="w-full p-2 border rounded mb-4">
+
+      <!-- Name -->
+      <label class="block mb-2 font-semibold">Full Name</label>
+      <input type="text" class="w-full p-2 border rounded mb-4">
+
+      <!-- Dropdown -->
+      <label class="block mb-2 font-semibold">Select Vegetable</label>
+      <select class="w-full p-2 border rounded mb-4">
+        <option>Tomato</option>
+        <option>Carrot</option>
+        <option>Capsicum</option>
+      </select>
+
+      <!-- Quantity -->
+      <label class="block mb-2 font-semibold">Quantity Needed (kg)</label>
+      <input type="number" class="w-full p-2 border rounded mb-4">
+
+      <!-- Textarea -->
+      <label class="block mb-2 font-semibold">Address / Description</label>
+      <textarea class="w-full p-2 border rounded mb-4"></textarea>
+
+      <!-- Radio -->
+      <label class="block font-semibold mt-3">Mode of Payment</label>
+      <div class="mt-2">
+        <label class="mr-4">
+          <input type="radio" name="payment"> Cash
+        </label>
+        <label class="mr-4">
+          <input type="radio" name="payment"> UPI
+        </label>
+        <label>
+          <input type="radio" name="payment"> Card
+        </label>
+      </div>
+
+      <!-- Checkbox -->
+      <div class="mt-5">
+        <label class="flex items-center">
+          <input type="checkbox" class="mr-2">
+          Are you an annual member?
+        </label>
+      </div>
+
+      <!-- Submit -->
+      <button class="mt-6 w-full bg-green-600 text-white py-2 rounded hover:bg-green-700">
+        Book Now
+      </button>
+
+    </form>
+
+  </div>
+
+  <br><br>
+
+</body>
+</html>
